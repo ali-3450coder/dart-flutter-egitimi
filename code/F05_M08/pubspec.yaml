@@ -1,0 +1,13 @@
+name: dependency_lab
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  greeting:
+    path: packages/greeting
+    version: ^1.2.0
+dev_dependencies:
+  audit_helper:
+    path: packages/audit_helper
+    version: ^0.2.0

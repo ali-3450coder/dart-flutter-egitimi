@@ -1,0 +1,5 @@
+.dart_tool/
+build/
+# LocalFileComparator yeniden ürettiğinde test/failures altına masterImage/testImage/
+# isolatedDiff/maskedDiff PNG'leri düşer; bunlar yeni baseline değildir, yoksayılır.
+test/failures/

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "complete",
+    "boundary": "istemci → not hizmeti",
+    "asset": "özel not",
+    "threat": "yetkisiz gösterim",
+    "control": "sunucuda sahiplik kararı",
+    "owner": "API ekibi",
+    "acceptance": "başka hesaba içerik dönmez",
+    "expected_missing": []
+  },
+  {
+    "id": "missing_boundary",
+    "boundary": "",
+    "asset": "özel not",
+    "threat": "yetkisiz gösterim",
+    "control": "sunucuda sahiplik kararı",
+    "owner": "API ekibi",
+    "acceptance": "başka hesaba içerik dönmez",
+    "expected_missing": [
+      "boundary"
+    ]
+  },
+  {
+    "id": "missing_owner",
+    "boundary": "istemci → not hizmeti",
+    "asset": "özel not",
+    "threat": "yetkisiz gösterim",
+    "control": "sunucuda sahiplik kararı",
+    "owner": "",
+    "acceptance": "başka hesaba içerik dönmez",
+    "expected_missing": [
+      "owner"
+    ]
+  },
+  {
+    "id": "missing_control_and_evidence_plan",
+    "boundary": "istemci → not hizmeti",
+    "asset": "özel not",
+    "threat": "yetkisiz gösterim",
+    "control": "",
+    "owner": "API ekibi",
+    "acceptance": "",
+    "expected_missing": [
+      "control",
+      "acceptance"
+    ]
+  },
+  {
+    "id": "missing_asset_and_threat",
+    "boundary": "istemci → not hizmeti",
+    "asset": "",
+    "threat": "",
+    "control": "sunucuda sahiplik kararı",
+    "owner": "API ekibi",
+    "acceptance": "başka hesaba içerik dönmez",
+    "expected_missing": [
+      "asset",
+      "threat"
+    ]
+  },
+  {
+    "id": "placeholder_text_not_detected",
+    "boundary": "istemci → not hizmeti",
+    "asset": "özel not",
+    "threat": "yetkisiz gösterim",
+    "control": "yok",
+    "owner": "API ekibi",
+    "acceptance": "TBD",
+    "expected_missing": []
+  }
+]

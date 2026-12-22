@@ -1,0 +1,17 @@
+name: history_lab
+description: Flutter web URL gecmisi laboratuvari.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.13.4
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+

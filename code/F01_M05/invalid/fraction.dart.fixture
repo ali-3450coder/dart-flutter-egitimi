@@ -1,0 +1,5 @@
+void main() {
+  var count = 3;
+  count = 3.5;
+  print(count);
+}

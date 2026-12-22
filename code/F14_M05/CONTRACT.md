@@ -1,0 +1,13 @@
+# F14_M05 — Sonlu transport sözleşmesi
+
+- SDK standart dart:io/dart:async/dart:convert; yeni paket yok. Fixture yalnız loopbackIPv4 ve OS tarafından seçilmiş port0.
+- GET /snapshot:200 application/json; body {"value":2}. REST kaynak görünümü; tam REST mimari uygunluğu testi değil.
+- GET /events:200 text/event-stream; UTF-8, CRLF; ilk yanıtta id1 update ve iki data satırı. İlk event okunana kadar Completer bariyeri EOF'yi engeller. İkinci istek Last-Event-ID:1 taşımalıdır; fixture id1'i yeniden oynatır ve id2'yi ekler.
+- SSE parser: BOM yalnız başlangıçta kaldırılır; CR/LF/CRLF LineSplitter ile; yorum ve bilinmeyen alan atlanır; ilk kolon alanı ayırır, değerde en fazla bir başlangıç boşluğu kaldırılır; data satırları LF ile birleşir; boş satır teslim eder; varsayılan event message; id kalıcıdır, boş id sıfırlar, NUL içeren id yok sayılır; data'sız event teslim edilmez; tamamlanmamış EOF event'i atılır. retry alanı kullanılmaz. Bu manuel sonlu istemci tarayıcı EventSource uygulaması değildir.
+- Her SSE yanıtının toplam raw gövdesi4096byte;4097ret. Geçersiz UTF8 FormatException. Sürekli bağlantı, sınırsız tek event veya tam EventSource reconnect/time/204/redirect davranışı hedef değil.
+- Uygulama id'si int1..100; başlangıç last=0; id<=last duplicate/stale, yayımlanmaz; id=last+1 ilerler; boşluk sequence_gap, last değişmez. Bu monoton sıra sözleşmesi SSE standardının id kısıtı değildir.
+- GET /ws WebSocket upgrade; istemci subscribe metni göndermeden server veri göndermez. Bağlantı1 mesaj1 ardından1011; bağlantı2 mesaj1,2 ardından1000. Mesajlar String; binary bu istemci sözleşmesine aykırı. API mesaj döndürür, TCP paket/WebSocket frame sınırını açığa çıkarmaz.
+- /reject upgrade isteği400; WebSocketException beklenir.1011 server error close frame'idir, Dart stream onError kanıtı değildir.1000 normal kapanıştır. TCP reset/TLS/bozuk frame bu fixture'da sınanmıyor.
+- SSE ve WS en fazla2girişim; fixture ikinci girişimde başarı vermelidir, aksi durumda nihai assertion başarısızdır. Gerçek üretim reconnect scheduler/backoff/jitter/ack/outbox yok. Yeniden bağlantı kayıp mesajı geri getirmez; replay+duplicate filtresi yalnız bu id sözleşmesine bağlıdır.
+- observe beş saniyelik test gözlem sınırı; kaynak işi kendiliğinden iptal etmez. Başarılı ve beklenen upgrade-ret yolunda socket/client/server/iterator/handler Future sahipliği gözlenir; zorlanmış timeout sonrası bütün geç bağlantıların iptal edildiği iddiası yok.
+- Handler Future'larına hata dinleyicisi hemen eklenir, Future.wait ile kapanışta gözlenir; hata listesi boş değilse başarı yazılmaz. dispose bariyeri her durumda serbest bırakır; client.close(force:true), peer.close ve server.close(force:true) bu fixture sahibinindir.

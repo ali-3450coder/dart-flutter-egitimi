@@ -1,0 +1,10 @@
+void showLength(String? text) {
+  if (text != null) {
+    text = null;
+    print(text.length);
+  }
+}
+
+void main() {
+  showLength('Dart');
+}

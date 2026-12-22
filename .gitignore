@@ -1,0 +1,27 @@
+.dart_tool/
+.pub-cache/
+.cache/
+build/
+coverage/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+key.properties
+.obsidian/workspace*.json
+.test-work/
+# Öğrencinin kendi çalışma kopyaları (bkz. ogrenci/CALISMA_DUZENI.md)
+ogrenci/calisma/*
+!ogrenci/calisma/.gitkeep
+.idea/
+*.iml
+local.properties
+.kotlin/
+.gradle/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/test/failures/

@@ -1,0 +1,16 @@
+enum Action { read, edit }
+
+enum Decision { allowed, denied }
+
+class ServerPolicy {
+  final Map<String, String> _owners;
+
+  ServerPolicy(Map<String, String> owners) : _owners = Map.unmodifiable(owners);
+
+  Decision decide(String? verifiedUserId, String documentId, Action action) {
+    final ownerId = _owners[documentId];
+    if (verifiedUserId == null || ownerId == null) return Decision.denied;
+    // Okuma için belge sahipliği kuralını burada ekle.
+    return Decision.denied;
+  }
+}

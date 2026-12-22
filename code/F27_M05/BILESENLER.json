@@ -1,0 +1,21 @@
+{
+  "format": "chainlens-inventory-v1",
+  "application": {
+    "name": "ChainLens demo",
+    "version": "0.1.0",
+    "license": "NOASSERTION"
+  },
+  "buildAndRun": [
+    {
+      "name": "Dart SDK",
+      "version": "recorded by local runner",
+      "role": "build and runtime"
+    },
+    {
+      "name": "Python standard library",
+      "version": "recorded by local runner",
+      "role": "packaging"
+    }
+  ],
+  "thirdPartyApplicationPackages": []
+}

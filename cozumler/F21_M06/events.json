@@ -1,0 +1,41 @@
+[
+  {
+    "event": "document_read",
+    "outcome": "allowed",
+    "email": "ada@example.invalid",
+    "token": "SENTETIK_TOKEN_1"
+  },
+  {
+    "event": "document_read",
+    "outcome": "denied",
+    "email": "deniz@example.invalid",
+    "detail": "SENTETIK_BELGE_METNI"
+  },
+  {
+    "event": "profile_open",
+    "outcome": "allowed",
+    "email": "ada@example.invalid"
+  },
+  {
+    "event": "document_read",
+    "outcome": "SENTETIK_SERBEST_METIN"
+  },
+  {
+    "event": "SENTETIK_OLAY_ADI",
+    "outcome": "allowed"
+  },
+  {
+    "event": "document_edit",
+    "outcome": "allowed",
+    "note": "SENTETIK_NOT"
+  },
+  {
+    "event": "document_edit",
+    "outcome": "denied",
+    "note": "SENTETIK_NOT"
+  },
+  {
+    "event": "document_edit",
+    "outcome": "SENTETIK_SERBEST_METIN"
+  }
+]

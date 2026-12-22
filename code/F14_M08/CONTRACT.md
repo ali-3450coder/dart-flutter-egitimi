@@ -1,0 +1,11 @@
+# F14_M08 — İki loopback server, tek iş işlemi
+
+Client→proxy→vendor; gerçek yerel HTTP, TLS yok. İki port OS tarafından seçilir. Caller token fixture eşitlik kontrolüdür, gerçek login/expiry/revocation sistemi değildir; M06 o mekanizmayı öğretir. Server-owned credential hassas olmayan fixture etiketi olup kaynakta görünür; üretim secret değildir. Dağıtılabilir istemciye gerçek servis credential'ı koyulmasını önleme kararı öğretilir.
+
+Proxy yalnız GET /reports/alice ve /reports/bob rotalarını tanır. Query varlığı, X-Api-Key veya X-Upstream-Url override400; yanlış method405; unknown route404; caller yok/yanlış401; owner farklı403. GET body en fazla 32 byte bellekte tutulur; overflow sonrası sonlu body eklenmeden drain edilir, EOF sonrası 413 verilir. 2s gözlem budget vardır; 1..32 byte 400, 33 byte 413. Timeout 408 dalı mevcut fakat arıza enjeksiyonuyla kanıtlanmadı.
+
+Yetkili, rotası ve gövdesi geçerli tek caller Alice için her 10 sanal saniyelik sabit pencerede en fazla 2 upstream girişimi vardır. Reddedilen input/auth/owner istekleri kotayı tüketmez; vendor 500/302/büyük response tüketir. Bunlar kimliksiz flood veya gerçek billing engeli değildir. Çok kullanıcı/çok süreç/kalıcı kota yoktur.
+
+Outbound sabit GET http://127.0.0.1:{vendorPort}/fixed-report, tek server X-Api-Key. Gelen headers kopyalanmaz. Redirect false. Response 256 byte sınırı/2s gözlem budget, sadece 200 ve report String alanı client'a döner; vendor private alan/header veya ham error taşınmaz. Büyük 257 byte yanıt 502 ve sonraki küçük yanıt 200 testi vardır. JSON/haberleşme/timeout ret 502; timeout dalları ayrıca sınanmadı. Loglar yalnız status=NNN formatıdır. Dönen rapor String'i fixture veri şemasında hassas olmayan izinli içeriktir; genel DLP/redaction motoru değildir.
+
+Future.timeout alt future'ı iptal etmez. Response tarafında await-for hata alınca abonelik iptal edilir; outbound HttpClient finally force-close edilir. Incoming overflow ise sonlu gövdeyi drain eder; erken cancel ile 413 yanıtının socket kapanışında kaybolması önlenir. Incoming body timeout'ında future hemen iptal edilmez; fixture sonlu/sınırlı clientlarla çalışır, genel slowloris/backpressure/DoS savunması değildir. DNS rebinding, bulut metadata erişimi, egress politika, TLS, cloud secret manager veya gerçek mobil güvenlik kanıtı yoktur. F13 ürün kapısı açık.

@@ -1,0 +1,4 @@
+name: first_package
+publish_to: none
+environment:
+  sdk: '>=99.0.0 <100.0.0'

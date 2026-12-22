@@ -1,0 +1,11 @@
+# F14_M09 — App-owned cache sözleşmesi
+
+Native loopback GET fixture, tek endpoint/report. Caller Alice/Bob sabit fixture bearer eşitliğidir; gerçek login veya credential yok. Cache key kullanıcı+endpoint, session() her çağrıda generation artırıp bütün entryleri siler. Token request başında snapshot alınır. Header ve body sonrası generation kontrol edilir; eski kullanıcı sonucu yeni oturuma yazılmaz. Logout signed_out ve boş cache verir.
+
+ETag kullanıcı/sürüm için opaque quoted String. İlk/changed200 body, aynı If-None-Match304 body yok;304 yalnız aynı user/key entry varsa reuse. Entry yoksa304 hata. Data+validator+policy+validated time birlikte saklanır. Exact üç policy sözleşmesi: private, max-age=10 (<10 fresh); private, no-cache (sakla ama her kullanımda revalidate, offline yok); no-store veya bilinmeyen (saklama/öncekini sil). Bu tam RFC cache parser/Date/Age/Vary engine değildir. Saat deterministik ve ileri yönlü testtir; gerçek clock-synchronization sistemi değildir.
+
+Header200/304 dışındaysa body beklenmeden hata.401/403 nesli artırır ve cache'i temizler. Eski nesildeki gövde ve offline snapshot reddedilir;500 stale yok. ErrorHold testi gerçek401/403/500 header+ilkbyte gönderir, contentLength2 ama body sonu gate açılana dek yok. Client body tamamlanmadan http_status hatası verir; eski veriye düşmez. Fixture bu özel client-abort dalında IOException bekler, diğer handler hataları başarıya dönüşmez.
+
+Yalnız IOException/TimeoutException ve aynı generation, private,max-age=10 entry için age<=30 ile açık stale offline View üretilebilir. no-cache/no-store veya entry yok/age>30 ret. Bu server revocation durumunu offline doğrulamaz; hassas ekran için no-cache/no-store seçimi gerekir. Body FormatException/boyut bozukluğu fallback değildir. Response256byte app buffer; gerçek257byte ret testi ve cleanup. Her request kendi HttpClient sahibini finally force-close eder; Future.timeout kaynak iptali değildir.
+
+Gerçek kesinti fixture server.close ile oluşturulur; yeni per-request client kapalı loopback portuna bağlanamaz. Android uçak modu, browser offline, UI, persistent cache, write-back/outbox, TLS/Internet, CORS runtime, tam RFC directive/validator parsing yoktur. F13 ürün kapısı açık kalır. Faz kabulü çözümsüz öğrenci görevidir; üretim kapanışı öğrenci başarısı değildir.

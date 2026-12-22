@@ -1,0 +1,1 @@
+String readBrowserLanguage() => 'Tarayıcı yok';

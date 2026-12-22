@@ -1,0 +1,6 @@
+name: portable_magnitude
+description: A local teaching package with a portable magnitude API and explicit platform adapters.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.13.4 <4.0.0'

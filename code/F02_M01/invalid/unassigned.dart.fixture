@@ -1,0 +1,8 @@
+void show(bool approved) {
+  String message;
+  if (approved) {
+    message = 'Onay';
+  }
+  print(message);
+}
+void main() { show(false); }

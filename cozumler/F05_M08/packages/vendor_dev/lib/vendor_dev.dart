@@ -1,0 +1,1 @@
+const vendorNote = 'Bağımlılığın geliştirmesi';

@@ -1,0 +1,7 @@
+void show(Object value) {
+  print(value.length);
+}
+
+void main() {
+  show('Dart');
+}

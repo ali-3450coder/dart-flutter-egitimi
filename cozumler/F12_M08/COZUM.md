@@ -1,0 +1,3 @@
+# F12_M08 çözüm gerekçesi
+Dar panel watch ile bütün modele abone olursa yalnız gösterilen alanı okumak aboneliği daraltmaz. select ile seçilen int primary olduğu için secondary bildirimi bu bağımlıyı kirletmez. Consumer+Selector çifti de aynı amaçla kullanılabilir; parent güncellemesi yine farklı bir rebuild nedenidir.
+Reset ödevinde iki alanı sıfır olan yeni snapshot _replace üzerinden yayımlanır. Aynı değerler alan bazında karşılaştırıldığı için zaten sıfırda bildirim olmaz. Eski snapshot değiştirilmez. Alternatif: ayrı if guard yazmak mümkündür fakat mevcut merkezî no-op kontrolünü tekrarlamak gereksizdir.

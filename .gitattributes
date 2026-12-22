@@ -1,0 +1,3 @@
+# Satır sonu dönüşümü kapalı: bazı doğrulama betikleri kaynak ve kanıt dosyalarının
+# SHA-256 değerini denetler. Git'in CRLF/LF dönüşümü bu hash'leri bozardı.
+* -text

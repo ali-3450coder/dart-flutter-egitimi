@@ -1,0 +1,8 @@
+LogScope P1 — eğitim teslim paketi
+
+Copyright (c) 2026 ali-3450coder
+
+Bu paketin uygulama kaynakları Dart ve Flutter Eğitimi deposunun parçasıdır ve
+deponun kökündeki LICENSE dosyasında yer alan MIT lisansıyla dağıtılır.
+Derlenmiş executable Dart runtime içerir. Dart SDK lisansının kopyası
+DART_LICENSE.txt içindedir.

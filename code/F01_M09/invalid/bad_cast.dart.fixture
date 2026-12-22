@@ -1,0 +1,8 @@
+void show(Object? value) {
+  final text = value as String;
+  print(text);
+}
+
+void main() {
+  show(7);
+}

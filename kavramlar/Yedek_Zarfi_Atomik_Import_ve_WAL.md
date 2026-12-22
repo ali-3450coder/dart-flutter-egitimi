@@ -1,0 +1,6 @@
+# Yedek zarfı, atomik import ve WAL
+İlk öğretim [[F13_M08]]. · İlgili: [[Sema_Migration_ve_Rollback]] (atomik replace+rollback güvencesinin şema migration'daki aynı transaction/rollback ilkesiyle paralelliği)
+
+Logical export seçili içerik alanlarının sürümlü temsilidir; DB dosyası veya secret/key yedeği değildir. Strict UTF8 ve semantik doğrulama mutasyondan önce; replace DELETE+INSERT tek transaction'da yapılır. Adler32 kazara bozulma kontrolüdür; authenticity/encryption sağlamaz. Pending outbox'ın dışlanması senkronizasyon durumunu geri yükleme sorununu otomatik çözmez. WAL'de commit edilmiş yeni sayfalar -wal içinde olabilir; raw .db kopyası tutarlı canlı backup garantisi değildir. Reader snapshot'ı ile tek writer sınırı farklı konulardır. [[F13_M06]] · [[F13_M07]]. Gerçek uçak modu/Flutter UI faz kabulü konsol kanıtından ayrıdır.
+
+Şimdi yapılabilir native bütünleştirme, öğretilmiş dosya/SQLite/cache/outbox/Windows DPAPI fixture becerilerini birleştirir. Gerçek Flutter/Android uçak modu ürün görevi F14 ağ ve ilgili Android/native secure-storage öğretimi tamamlanana kadar değerlendirilemez; BEKLİYOR kalır. Native görevin başarısı gerçek ürün kabulünün yerine geçmez. F14 kaynak üretimine devam edilmesi ürün kabulü başarısı değildir.

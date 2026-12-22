@@ -1,0 +1,8 @@
+void assign(dynamic value) {
+  String text = value;
+  print(text);
+}
+
+void main() {
+  assign(7);
+}

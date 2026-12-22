@@ -1,0 +1,4 @@
+void main() {
+  int half = 6 / 2;
+  print(half);
+}

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "standard_only",
+    "chain": true,
+    "name": true,
+    "time": true,
+    "pin_required": false,
+    "presented": null,
+    "pins": [],
+    "expected": "accepted"
+  },
+  {
+    "id": "trusted_current",
+    "chain": true,
+    "name": true,
+    "time": true,
+    "pin_required": true,
+    "presented": "A",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "accepted"
+  },
+  {
+    "id": "trusted_backup",
+    "chain": true,
+    "name": true,
+    "time": true,
+    "pin_required": true,
+    "presented": "B",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "accepted"
+  },
+  {
+    "id": "new_key_not_deployed",
+    "chain": true,
+    "name": true,
+    "time": true,
+    "pin_required": true,
+    "presented": "C",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "pin_rejected"
+  },
+  {
+    "id": "empty_required_set",
+    "chain": true,
+    "name": true,
+    "time": true,
+    "pin_required": true,
+    "presented": "A",
+    "pins": [],
+    "expected": "pin_rejected"
+  },
+  {
+    "id": "wrong_service",
+    "chain": true,
+    "name": false,
+    "time": true,
+    "pin_required": true,
+    "presented": "A",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "tls_rejected"
+  },
+  {
+    "id": "expired",
+    "chain": true,
+    "name": true,
+    "time": false,
+    "pin_required": true,
+    "presented": "A",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "tls_rejected"
+  },
+  {
+    "id": "chain_untrusted",
+    "chain": false,
+    "name": true,
+    "time": true,
+    "pin_required": true,
+    "presented": "A",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "tls_rejected"
+  },
+  {
+    "id": "chain_and_pin_both_fail",
+    "chain": false,
+    "name": true,
+    "time": true,
+    "pin_required": true,
+    "presented": "Z",
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "tls_rejected"
+  },
+  {
+    "id": "no_pin_presented",
+    "chain": true,
+    "name": true,
+    "time": true,
+    "pin_required": true,
+    "presented": null,
+    "pins": [
+      "A",
+      "B"
+    ],
+    "expected": "pin_rejected"
+  }
+]

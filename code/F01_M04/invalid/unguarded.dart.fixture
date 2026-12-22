@@ -1,0 +1,4 @@
+void main() {
+  int divisor = 0;
+  print((10 ~/ divisor > 1) && (divisor != 0));
+}

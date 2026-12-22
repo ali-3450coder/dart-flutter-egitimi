@@ -1,0 +1,50 @@
+{
+  "kind": "synthetic",
+  "cases": [
+    {
+      "id": "gtk_not_detected",
+      "build_exit": 1,
+      "gtk_detected": false,
+      "bundle_complete": false,
+      "missing_libraries": [],
+      "window_smoke": false,
+      "next": "toolchain"
+    },
+    {
+      "id": "binary_only",
+      "build_exit": 0,
+      "gtk_detected": true,
+      "bundle_complete": false,
+      "missing_libraries": [],
+      "window_smoke": false,
+      "next": "bundle"
+    },
+    {
+      "id": "loader_failure",
+      "build_exit": 0,
+      "gtk_detected": true,
+      "bundle_complete": true,
+      "missing_libraries": ["libgtk-3.so.0"],
+      "window_smoke": false,
+      "next": "runtime"
+    },
+    {
+      "id": "window_pending",
+      "build_exit": 0,
+      "gtk_detected": true,
+      "bundle_complete": true,
+      "missing_libraries": [],
+      "window_smoke": false,
+      "next": "window"
+    },
+    {
+      "id": "window_measured",
+      "build_exit": 0,
+      "gtk_detected": true,
+      "bundle_complete": true,
+      "missing_libraries": [],
+      "window_smoke": true,
+      "next": "tested_host_only"
+    }
+  ]
+}

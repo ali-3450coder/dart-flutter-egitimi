@@ -1,0 +1,7 @@
+Never fail() {
+  return 3;
+}
+
+void main() {
+  fail();
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Listenable laboratuvarı",
+  "short_name": "Listenable",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6750a4",
+  "description": "Dinlenebilir değişiklik bildirimi.",
+  "prefer_related_applications": false
+}

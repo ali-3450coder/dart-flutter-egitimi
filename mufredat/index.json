@@ -1,0 +1,2040 @@
+{
+  "schema": 1,
+  "phases": [
+    {
+      "id": "F00",
+      "title": "Başlangıç ve çalışma ortamı",
+      "file": "mufredat/F00.md",
+      "gate": "Temiz bir klasörde ilk programı çalıştırıp hata mesajını açıklamak",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F00_M00",
+          "title": "Flutter SDK, Git ve editör kurulumu",
+          "prerequisites": [],
+          "kind": "DART"
+        },
+        {
+          "id": "F00_M01",
+          "title": "Dart ve Flutter ayrımı",
+          "prerequisites": [
+            "F00_M00"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F00_M02",
+          "title": "Terminal dosya ve proje yolları",
+          "prerequisites": [
+            "F00_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F00_M03",
+          "title": "SDK sürümü ve ilk program",
+          "prerequisites": [
+            "F00_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F00_M04",
+          "title": "Editör hata mesajı ve debugger",
+          "prerequisites": [
+            "F00_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F00_M05",
+          "title": "UTF-8 Türkçe giriş çıkış",
+          "prerequisites": [
+            "F00_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F00_M06",
+          "title": "Paket yapısı ve pubspec",
+          "prerequisites": [
+            "F00_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F00_M07",
+          "title": "Git yerel sürümleme ve geri alma",
+          "prerequisites": [
+            "F00_M06"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "Terminal komutunun çalışma dizini, source/SDK/program ayrımı, debug breakpoint, formatter/analyzer tanıları, package ve uygulama ayrımı, SDK language constraint ve lockfile."
+    },
+    {
+      "id": "F01",
+      "title": "Değerler tipler ve null safety",
+      "file": "mufredat/F01.md",
+      "gate": "Tip ve null hatalarını açıklayıp güvenli veri modeli yazmak",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F01_M01",
+          "title": "Değer değişken ve atama",
+          "prerequisites": [
+            "F00_M07"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M02",
+          "title": "int double num ve aritmetik",
+          "prerequisites": [
+            "F01_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M03",
+          "title": "String kaçış interpolation Unicode",
+          "prerequisites": [
+            "F01_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M04",
+          "title": "bool karşılaştırma ve mantık",
+          "prerequisites": [
+            "F01_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M05",
+          "title": "var ve açık tip çıkarımı",
+          "prerequisites": [
+            "F01_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M06",
+          "title": "final const ve çalışma zamanı",
+          "prerequisites": [
+            "F01_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M07",
+          "title": "Nullable tipler ve null",
+          "prerequisites": [
+            "F01_M06"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M08",
+          "title": "Null operatörleri ve type promotion",
+          "prerequisites": [
+            "F01_M07"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F01_M09",
+          "title": "dynamic Object Object? ve sound typing",
+          "prerequisites": [
+            "F01_M08"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "int/double sınırları ve web farkları; ~/ % ++ --; == != identical; && || ! kısa devre; is/is! as; ?? ??= ?. ?.. !; late ve LateInitializationError; const canonicalization; String rune/grapheme ayrımı; Never ve void."
+    },
+    {
+      "id": "F02",
+      "title": "Kontrol akışı ve koleksiyonlar",
+      "file": "mufredat/F02.md",
+      "gate": "Veri yapısı seçimini gerekçelendiren küçük konsol uygulaması",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F02_M01",
+          "title": "if else ve kapsam",
+          "prerequisites": [
+            "F01_M09"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M02",
+          "title": "switch ifadeleri ve exhaustiveness",
+          "prerequisites": [
+            "F02_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M03",
+          "title": "for while do while",
+          "prerequisites": [
+            "F02_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M04",
+          "title": "break continue ve döngü izleme",
+          "prerequisites": [
+            "F02_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M05",
+          "title": "List indeks ve değişebilirlik",
+          "prerequisites": [
+            "F02_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M06",
+          "title": "Set üyelik ve eşitlik",
+          "prerequisites": [
+            "F02_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M07",
+          "title": "Map anahtar değer ve arama",
+          "prerequisites": [
+            "F02_M06"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M08",
+          "title": "Collection if for spread ve null-aware öğeler",
+          "prerequisites": [
+            "F02_M07"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F02_M09",
+          "title": "Iterable tembel işlemler ve karmaşıklık",
+          "prerequisites": [
+            "F02_M08"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "switch statement/expression; exhaustiveness; when guard; indexed iteration; ... ve ...?; collection if/for ve sürüme uygun null-aware elements; map/where/fold/expand/any/every; cascade .. ve null-shorting ?..; List mutability/unmodifiable ve shallow copy."
+    },
+    {
+      "id": "F03",
+      "title": "Fonksiyonlar ve modern Dart desenleri",
+      "file": "mufredat/F03.md",
+      "gate": "Parametrelerin her birini açıklayıp test edilebilir dönüşüm hattı yazmak",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F03_M01",
+          "title": "Fonksiyon çağrı dönüş ve void",
+          "prerequisites": [
+            "F02_M09"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M02",
+          "title": "Zorunlu konumsal parametreler",
+          "prerequisites": [
+            "F03_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M03",
+          "title": "Named required ve varsayılan parametre",
+          "prerequisites": [
+            "F03_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M04",
+          "title": "Optional positional parametreler",
+          "prerequisites": [
+            "F03_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M05",
+          "title": "Fonksiyon tipleri typedef ve callback",
+          "prerequisites": [
+            "F03_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M06",
+          "title": "Lexical scope closure ve tear-off",
+          "prerequisites": [
+            "F03_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M07",
+          "title": "Records ve destructuring",
+          "prerequisites": [
+            "F03_M06"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M08",
+          "title": "Patterns guard ve pattern switch",
+          "prerequisites": [
+            "F03_M07"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F03_M09",
+          "title": "Saf fonksiyonlar ve yan etkiler",
+          "prerequisites": [
+            "F03_M08"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "Konumsal, optional positional, named, required, default, nullable parametreler; return/arrow; anonymous function; closure capture; recursive base case; tear-off; record positional/named field; variable/constant/object/list/map/record patterns ve guard."
+    },
+    {
+      "id": "F04",
+      "title": "Nesne modeli ve API tasarımı",
+      "file": "mufredat/F04.md",
+      "gate": "Gerekçeli bir domain modeli ve yanlış kullanım testleri",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F04_M01",
+          "title": "Sınıf nesne alan ve yöntem",
+          "prerequisites": [
+            "F03_M09"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M02",
+          "title": "Kurucular named constructor initializer",
+          "prerequisites": [
+            "F04_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M03",
+          "title": "factory const constructor ve yönlendirme",
+          "prerequisites": [
+            "F04_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M04",
+          "title": "Encapsulation library private getter setter",
+          "prerequisites": [
+            "F04_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M05",
+          "title": "static nesne üyeleri enum ve enhanced enum",
+          "prerequisites": [
+            "F04_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M06",
+          "title": "abstract interface implements ve callable class",
+          "prerequisites": [
+            "F04_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M07",
+          "title": "extends override polymorphism ve composition",
+          "prerequisites": [
+            "F04_M06"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M08",
+          "title": "Mixin on ve mixin class",
+          "prerequisites": [
+            "F04_M07"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M09",
+          "title": "sealed base final interface class modifier",
+          "prerequisites": [
+            "F04_M08"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M10",
+          "title": "Eşitlik hashCode immutable model ve operator overloading",
+          "prerequisites": [
+            "F04_M09"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M11",
+          "title": "extension ve extension type",
+          "prerequisites": [
+            "F04_M10"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F04_M12",
+          "title": "Generics bounds covariance ve cast",
+          "prerequisites": [
+            "F04_M11"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "enum ve enhanced enum; this/super parametreleri; initializer/assert/redirecting/generative/factory/const kurucu; named constructors; inheritance/composition; mixin constraints; class modifiers ve library boundary; operator overloading ve callable class; extension resolution; generic bounds ve variance; Object üyeleri."
+    },
+    {
+      "id": "F05",
+      "title": "Hata dosya ve paket mühendisliği",
+      "file": "mufredat/F05.md",
+      "gate": "Bozuk girdide veri kaybetmeyen testli dosya aracı",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F05_M01",
+          "title": "Exception Error throw ve stack trace",
+          "prerequisites": [
+            "F04_M12"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M02",
+          "title": "try catch on finally rethrow",
+          "prerequisites": [
+            "F05_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M03",
+          "title": "Özel hata ve sonuç modeli",
+          "prerequisites": [
+            "F05_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M04",
+          "title": "Path File Directory ve güvenli sınır",
+          "prerequisites": [
+            "F05_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M05",
+          "title": "UTF-8 dosya JSON ve CSV ayrıştırma",
+          "prerequisites": [
+            "F05_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M06",
+          "title": "Kaynak kapatma ve kısmi hata",
+          "prerequisites": [
+            "F05_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M07",
+          "title": "Import export library ve paket sınırı",
+          "prerequisites": [
+            "F05_M06"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M08",
+          "title": "pub bağımlılık sürümü lockfile",
+          "prerequisites": [
+            "F05_M07"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F05_M09",
+          "title": "Format analyze lint ve test paketi",
+          "prerequisites": [
+            "F05_M08"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "assert üretim doğrulaması değildir; Error/Exception/rethrow farkı; regex güven sınırı; JSON encode/decode ve schema; CSV quoted/newline ayrımı; platform path separator; symlink/path traversal; process exit code; test grup/setup/teardown/matchers ve coverage; annotations ve code generation/build_runner gerektiğinde gerekçesiyle."
+    },
+    {
+      "id": "F06",
+      "title": "Asenkronluk ve paralel çalışma",
+      "file": "mufredat/F06.md",
+      "gate": "Zamanlama hatasını tekrarlanabilir testle yakalamak",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F06_M01",
+          "title": "Event loop ve microtask",
+          "prerequisites": [
+            "F05_M09"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M02",
+          "title": "Future then ve hata zinciri",
+          "prerequisites": [
+            "F06_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M03",
+          "title": "async await ve sıralama",
+          "prerequisites": [
+            "F06_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M04",
+          "title": "Future wait timeout retry ve idempotency",
+          "prerequisites": [
+            "F06_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M05",
+          "title": "Stream listen async for ve broadcast",
+          "prerequisites": [
+            "F06_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M06",
+          "title": "Stream dönüşümü abonelik iptali",
+          "prerequisites": [
+            "F06_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M07",
+          "title": "Isolate mesajlaşma ve taşınabilirlik",
+          "prerequisites": [
+            "F06_M06"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M08",
+          "title": "CPU IO ayrımı ve ölçüm",
+          "prerequisites": [
+            "F06_M07"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F06_M09",
+          "title": "Yarış koşulları kapanış ve backpressure",
+          "prerequisites": [
+            "F06_M08"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "Future.error/complete, async stack, unawaited hata sorumluluğu; timeout işlemi otomatik iptal etmez; StreamController close/cancel/onError; single subscription/broadcast; subscription pause/resume; isolate sendable data; compute vs isolate ve platform farkı; iptal sözleşmesi."
+    },
+    {
+      "id": "F07",
+      "title": "İleri Dart ve performans",
+      "file": "mufredat/F07.md",
+      "gate": "Profil verisiyle bir darboğazı bulup ölçülü iyileştirmek",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F07_M01",
+          "title": "JIT AOT VM web ve Wasm ayrımı",
+          "prerequisites": [
+            "F06_M09"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F07_M02",
+          "title": "Bellek referans GC ve kaynak ömrü",
+          "prerequisites": [
+            "F07_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F07_M03",
+          "title": "Profiling benchmark ve ölçüm yanılgısı",
+          "prerequisites": [
+            "F07_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F07_M04",
+          "title": "Algoritma karmaşıklığı ve veri seçimi",
+          "prerequisites": [
+            "F07_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F07_M05",
+          "title": "Bytes typed_data endianness ve encoding",
+          "prerequisites": [
+            "F07_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F07_M06",
+          "title": "API uyumluluğu paket yayın hazırlığı",
+          "prerequisites": [
+            "F07_M05"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F07_M07",
+          "title": "FFI temel sınırlar ve native riskler",
+          "prerequisites": [
+            "F07_M06"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F07_M08",
+          "title": "Dart projesi teknik mülakat ve hata laboratuvarı",
+          "prerequisites": [
+            "F07_M07"
+          ],
+          "kind": "DART"
+        }
+      ],
+      "coverage": "VM JIT/AOT ile language semantics ayrımı; native resource finalization sınırları; benchmark warmup ve profile/release; dart:ffi memory ownership; JS interop ve web-only API sınırları; conditional import/export; compiler/code generation ve paket dokümantasyonu."
+    },
+    {
+      "id": "F08",
+      "title": "Dart capstone LogScope",
+      "file": "mufredat/F08.md",
+      "gate": "P1 LogScope bağımsız kullanım ve teslim kabulü",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F08_M01",
+          "title": "Gereksinimler tehdit modeli ve CLI sözleşmesi",
+          "prerequisites": [
+            "F07_M08"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F08_M02",
+          "title": "Argüman ayrıştırma ve katmanlar",
+          "prerequisites": [
+            "F08_M01"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F08_M03",
+          "title": "Streaming JSONL olay analizi",
+          "prerequisites": [
+            "F08_M02"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F08_M04",
+          "title": "Bozuk kayıt kısmi başarı ve raporlama",
+          "prerequisites": [
+            "F08_M03"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F08_M05",
+          "title": "Dosya sınırları ve hassas veri maskeleme",
+          "prerequisites": [
+            "F08_M04"
+          ],
+          "kind": "DART"
+        },
+        {
+          "id": "F08_M06",
+          "title": "Test benchmark ve dağıtım paketi",
+          "prerequisites": [
+            "F08_M05"
+          ],
+          "kind": "DART"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "title": "Flutter çalışma modeli",
+      "file": "mufredat/F09.md",
+      "gate": "Yaşam döngüsünü açıklayan çalışan ilk arayüz",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F09_M01",
+          "title": "Flutter engine framework embedder",
+          "prerequisites": [
+            "F08_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F09_M02",
+          "title": "İlk proje pubspec ve asset",
+          "prerequisites": [
+            "F09_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F09_M03",
+          "title": "runApp Widget ve immutable yapı",
+          "prerequisites": [
+            "F09_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F09_M04",
+          "title": "Widget Element RenderObject ayrımı",
+          "prerequisites": [
+            "F09_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F09_M05",
+          "title": "BuildContext ve widget ağacı",
+          "prerequisites": [
+            "F09_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F09_M06",
+          "title": "Stateless Stateful State ve lifecycle",
+          "prerequisites": [
+            "F09_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F09_M07",
+          "title": "Hot reload restart ve debugger",
+          "prerequisites": [
+            "F09_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F09_M08",
+          "title": "Widget testi ilk doğrulama",
+          "prerequisites": [
+            "F09_M07"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "pubspec assets/fonts/dependencies; Flutter SDK vs Dart SDK; immutable widget mutable State; initState/didChangeDependencies/didUpdateWidget/deactivate/dispose; mounted ve async gap; keys local/global ve identity; BuildContext scope."
+    },
+    {
+      "id": "F10",
+      "title": "Yerleşim ve görsel tasarım",
+      "file": "mufredat/F10.md",
+      "gate": "Küçük ve büyük ekranda taşmayan erişilebilir ekran",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F10_M01",
+          "title": "Constraints size position",
+          "prerequisites": [
+            "F09_M08"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F10_M02",
+          "title": "Row Column Flex Expanded Flexible",
+          "prerequisites": [
+            "F10_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F10_M03",
+          "title": "Stack Align ve taşma",
+          "prerequisites": [
+            "F10_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F10_M04",
+          "title": "Padding margin ve compositional tasarım",
+          "prerequisites": [
+            "F10_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F10_M05",
+          "title": "ListView GridView lazy ve sliver",
+          "prerequisites": [
+            "F10_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F10_M06",
+          "title": "Theme Material ve tasarım sistemi",
+          "prerequisites": [
+            "F10_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F10_M07",
+          "title": "Metin font görsel ve asset",
+          "prerequisites": [
+            "F10_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F10_M08",
+          "title": "Responsive adaptive breakpoint ve input",
+          "prerequisites": [
+            "F10_M07"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "Box ve sliver constraints; unbounded height/flex; SafeArea MediaQuery LayoutBuilder; ListView.builder; Material ve Cupertino yaklaşımı; light/dark theme; image loading/error; text scaling ve RTL; adaptive platform conventions."
+    },
+    {
+      "id": "F11",
+      "title": "Etkileşim formlar ve gezinme",
+      "file": "mufredat/F11.md",
+      "gate": "Form gezinme ve deep link senaryolarını test etmek",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F11_M01",
+          "title": "Gesture callback ve focus",
+          "prerequisites": [
+            "F10_M08"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M02",
+          "title": "TextEditingController dispose",
+          "prerequisites": [
+            "F11_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M03",
+          "title": "Form validation ve hata sunumu",
+          "prerequisites": [
+            "F11_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M04",
+          "title": "setState local state ve lifting state",
+          "prerequisites": [
+            "F11_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M05",
+          "title": "Navigation route ve geri davranışı",
+          "prerequisites": [
+            "F11_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M06",
+          "title": "Declarative routing ve deep link",
+          "prerequisites": [
+            "F11_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M09",
+          "title": "Nested Navigator ve geri önceliği",
+          "prerequisites": [
+            "F11_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M10",
+          "title": "Navigation restoration ve URL önceliği",
+          "prerequisites": [
+            "F11_M06",
+            "F11_M09"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M07",
+          "title": "Dialog sheet snackbar ve async yaşam döngüsü",
+          "prerequisites": [
+            "F11_M10"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F11_M08",
+          "title": "Localization Türkçe Unicode ve tarih",
+          "prerequisites": [
+            "F11_M07"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "Controller listener ownership/dispose; focus/keyboard; validation ve accessibility errors; Navigator stack; declarative router URL/deep link; nested navigation; restoration; localization arb/gen-l10n/plural; route parameter validation."
+    },
+    {
+      "id": "F12",
+      "title": "Durum yönetimi ve sürdürülebilir mimari",
+      "file": "mufredat/F12.md",
+      "gate": "Aynı özelliği test edilebilir sorumluluklarla kurmak",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F12_M01",
+          "title": "State türleri ownership ve tek kaynak",
+          "prerequisites": [
+            "F11_M08"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M02",
+          "title": "ChangeNotifier ValueNotifier ve Listenable",
+          "prerequisites": [
+            "F12_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M03",
+          "title": "InheritedWidget bağımlılık aktarımı",
+          "prerequisites": [
+            "F12_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M04",
+          "title": "UI data katmanı repository ve service",
+          "prerequisites": [
+            "F12_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M05",
+          "title": "Dependency injection ve test doubles",
+          "prerequisites": [
+            "F12_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M06",
+          "title": "Paket karşılaştırması ve bir araç seçimi",
+          "prerequisites": [
+            "F12_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M07",
+          "title": "Async state loading empty error success",
+          "prerequisites": [
+            "F12_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M08",
+          "title": "Immutable state ve yeniden oluşturma ölçümü",
+          "prerequisites": [
+            "F12_M07"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F12_M09",
+          "title": "Mimari karar kaydı ve aşırı soyutlama",
+          "prerequisites": [
+            "F12_M08"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "Local/app/ephemeral/persisted state; state ownership; provider package seçimi ve alternatives/ADR; optimistic update rollback; selector/rebuild sınırı; domain katmanı yalnız gerekliyse; generated serialization ve codegen maliyeti."
+    },
+    {
+      "id": "F13",
+      "title": "Kalıcı veri ve çevrimdışı çalışma",
+      "file": "mufredat/F13.md",
+      "gate": "Uçak modunda çalışıp veri kaybetmeden açılan uygulama",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F13_M01",
+          "title": "Dosya preferences database farkları",
+          "prerequisites": [
+            "F12_M09"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F13_M02",
+          "title": "SQL tablo ilişki kısıt ve transaction",
+          "prerequisites": [
+            "F13_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F13_M03",
+          "title": "SQLite repository ve sorgu planı",
+          "prerequisites": [
+            "F13_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F13_M04",
+          "title": "Şema migration ve geri kazanma",
+          "prerequisites": [
+            "F13_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F13_M05",
+          "title": "Cache invalidation ve offline-first",
+          "prerequisites": [
+            "F13_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F13_M06",
+          "title": "Senkronizasyon conflict ve outbox",
+          "prerequisites": [
+            "F13_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F13_M07",
+          "title": "Secure storage ve platform sınırları",
+          "prerequisites": [
+            "F13_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F13_M08",
+          "title": "Yedek içe dışa aktarım ve veri bütünlüğü",
+          "prerequisites": [
+            "F13_M07"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "CRUD parametreli SQL; index ve sorgu planı; foreign key; transaction isolation kavramı; WAL/locking sınırları; schema migration fixtures; import atomikliği; outbox idempotency; encryption ve secure storage aynı şey değildir."
+    },
+    {
+      "id": "F14",
+      "title": "Ağ API ve kimlik doğrulama",
+      "file": "mufredat/F14.md",
+      "gate": "Yerel servisle hata ağ kesintisi ve oturum senaryoları",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F14_M01",
+          "title": "DNS TCP TLS HTTP ve durum kodları",
+          "prerequisites": [
+            "F13_M08"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M02",
+          "title": "JSON DTO mapping ve veri doğrulama",
+          "prerequisites": [
+            "F14_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M03",
+          "title": "Yerel sahte sunucu ve API sözleşmesi",
+          "prerequisites": [
+            "F14_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M04",
+          "title": "Timeout cancel retry pagination ve rate limit",
+          "prerequisites": [
+            "F14_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M05",
+          "title": "REST WebSocket ve streaming",
+          "prerequisites": [
+            "F14_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M06",
+          "title": "Authentication authorization token ve oturum",
+          "prerequisites": [
+            "F14_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M07",
+          "title": "OAuth OIDC PKCE kavramsal akışı",
+          "prerequisites": [
+            "F14_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M08",
+          "title": "İstemcide sır saklama sınırı ve backend proxy",
+          "prerequisites": [
+            "F14_M07"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F14_M09",
+          "title": "Cache ETag bağlantısız senaryolar",
+          "prerequisites": [
+            "F14_M08"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "HTTP method/header/body/status; UTF-8 content-type; DNS TLS sertifika; REST pagination; websocket reconnect; SSE/streaming; authn/authz; refresh rotation; PKCE ve mobil OAuth redirect; CORS yalnız tarayıcı kısıtıdır."
+    },
+    {
+      "id": "F15",
+      "title": "Test erişilebilirlik ve sağlamlık",
+      "file": "mufredat/F15.md",
+      "gate": "Mutlu yolun yanında hata ve erişilebilirlik kanıtı",
+      "yogunluk": "cekirdek",
+      "modules": [
+        {
+          "id": "F15_M01",
+          "title": "Unit widget integration test ayrımı",
+          "prerequisites": [
+            "F14_M09"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F15_M02",
+          "title": "Fake clock bağımlılık ve determinism",
+          "prerequisites": [
+            "F15_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F15_M03",
+          "title": "Widget finder gesture ve pump",
+          "prerequisites": [
+            "F15_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F15_M04",
+          "title": "Golden test platform font farkları",
+          "prerequisites": [
+            "F15_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F15_M05",
+          "title": "Integration test cihaz senaryoları",
+          "prerequisites": [
+            "F15_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F15_M06",
+          "title": "Semantics screen reader klavye kontrast",
+          "prerequisites": [
+            "F15_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F15_M07",
+          "title": "Hata raporu log redaction ve observability",
+          "prerequisites": [
+            "F15_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F15_M08",
+          "title": "CI kalite kapıları ve regresyon",
+          "prerequisites": [
+            "F15_M07"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "Unit/widget/integration test isolation; mocks vs fakes; fake_async; golden baseline platform bağımlılığı; pump vs pumpAndSettle; semantics labels/touch target/keyboard; screen-reader manuel senaryosu; CI artifact log ve coverage sınırı."
+    },
+    {
+      "id": "F16",
+      "title": "İleri arayüz ve performans",
+      "file": "mufredat/F16.md",
+      "gate": "Profil kaydıyla arayüz darboğazını düzeltmek",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F16_M01",
+          "title": "Implicit explicit animation ve controller",
+          "prerequisites": [
+            "F15_M08"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F16_M02",
+          "title": "CustomPainter canvas ve hit testing",
+          "prerequisites": [
+            "F16_M01"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F16_M03",
+          "title": "Sliver scroll koordinasyonu",
+          "prerequisites": [
+            "F16_M02"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F16_M04",
+          "title": "Frame bütçesi jank ve DevTools",
+          "prerequisites": [
+            "F16_M03"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F16_M05",
+          "title": "Rebuild repaint raster ayrımı",
+          "prerequisites": [
+            "F16_M04"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F16_M06",
+          "title": "Görsel bellek cache ve sızıntı tanısı",
+          "prerequisites": [
+            "F16_M05"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F16_M07",
+          "title": "Platform channel plugin ve FFI",
+          "prerequisites": [
+            "F16_M06"
+          ],
+          "kind": "FLUTTER"
+        },
+        {
+          "id": "F16_M08",
+          "title": "Background task notification ve izinler",
+          "prerequisites": [
+            "F16_M07"
+          ],
+          "kind": "FLUTTER"
+        }
+      ],
+      "coverage": "TickerProvider ve animation dispose; implicit/explicit animation; gesture arena; repaint boundary; UI/raster frame; profile mode DevTools memory/CPU/network; background platform limits; platform channel codec ve native callback lifetime."
+    },
+    {
+      "id": "F17",
+      "title": "Android üretim mühendisliği",
+      "file": "mufredat/F17.md",
+      "gate": "Android release derlemesi ve gerçek cihaz senaryosu",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F17_M01",
+          "title": "Android proje Gradle JDK SDK ilişkisi",
+          "prerequisites": [
+            "F16_M08"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F17_M02",
+          "title": "Emulator gerçek cihaz ADB ve izinler",
+          "prerequisites": [
+            "F17_M01"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F17_M03",
+          "title": "Lifecycle process death state restoration",
+          "prerequisites": [
+            "F17_M02"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F17_M04",
+          "title": "Network security ve platform storage",
+          "prerequisites": [
+            "F17_M03"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F17_M05",
+          "title": "Flavors yapılandırma ve build mode",
+          "prerequisites": [
+            "F17_M04"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F17_M06",
+          "title": "Signing APK AAB ve sürümleme",
+          "prerequisites": [
+            "F17_M05"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F17_M07",
+          "title": "Yerel release testi ve mağaza teslim kontrolü",
+          "prerequisites": [
+            "F17_M06"
+          ],
+          "kind": "PLATFORM"
+        }
+      ],
+      "coverage": "Android manifest, Gradle/Kotlin/JDK uyumluluğu; permission denial/permanent denial; lifecycle process death; keystore ve key.properties korunması; versionCode/versionName; APK/AAB signing ve debug/release farkı; store upload ayrı yetki."
+    },
+    {
+      "id": "F18",
+      "title": "Web uygulaması ve dağıtım hazırlığı",
+      "file": "mufredat/F18.md",
+      "gate": "Web build ve tarayıcı senaryoları kanıtı",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F18_M01",
+          "title": "Web renderer Wasm JS ve browser farkları",
+          "prerequisites": [
+            "F17_M07"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F18_M02",
+          "title": "URL history deep link ve hosting fallback",
+          "prerequisites": [
+            "F18_M01"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F18_M03",
+          "title": "CORS CSP cookie ve güven sınırı",
+          "prerequisites": [
+            "F18_M02"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F18_M04",
+          "title": "Responsive mouse keyboard ve erişilebilirlik",
+          "prerequisites": [
+            "F18_M03"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F18_M05",
+          "title": "Web storage cache ve offline sınırları",
+          "prerequisites": [
+            "F18_M04"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F18_M06",
+          "title": "Web build boyut performance ve yerel hosting",
+          "prerequisites": [
+            "F18_M05"
+          ],
+          "kind": "PLATFORM"
+        }
+      ],
+      "coverage": "dart:io webde yok; JS/Wasm interop; URL strategy; SEO/ilk yükleme tradeoff; browser storage quota; service-worker/cache güncelliği; accessibility semantics ve CORS/CSP/cookie; actual browser runtime testi."
+    },
+    {
+      "id": "F19",
+      "title": "Windows masaüstü ve güvenli kurulum",
+      "file": "mufredat/F19.md",
+      "gate": "Windows debug release derlemesi ve masaüstü kullanım testi",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F19_M01",
+          "title": "Mevcut araç envanteri ve kurulum planı",
+          "prerequisites": [
+            "F18_M06"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F19_M02",
+          "title": "Visual Studio C++ workload Windows SDK CMake",
+          "prerequisites": [
+            "F19_M01"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F19_M03",
+          "title": "flutter doctor ve Windows cihazı",
+          "prerequisites": [
+            "F19_M02"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F19_M04",
+          "title": "Pencere klavye dosya seçimi ve native entegrasyon",
+          "prerequisites": [
+            "F19_M03"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F19_M05",
+          "title": "Windows release paketleme imza ve güncelleme",
+          "prerequisites": [
+            "F19_M04"
+          ],
+          "kind": "PLATFORM"
+        }
+      ],
+      "coverage": "Visual Studio vs VS Code; C++ compiler Windows SDK CMake Ninja bileşenleri; dosya izinleri; installer öncesi envanter; keyboard/window management; MSIX/installer signing ve güncelleme stratejisi."
+    },
+    {
+      "id": "F20",
+      "title": "Linux macOS ve iOS",
+      "file": "mufredat/F20.md",
+      "gate": "Her platform için ayrı gerçek kanıt veya açık engel",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F20_M01",
+          "title": "Platform yetenek matrisi ve koşullu import",
+          "prerequisites": [
+            "F19_M05"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F20_M02",
+          "title": "Linux toolchain paket bağımlılık ve desktop",
+          "prerequisites": [
+            "F20_M01"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F20_M03",
+          "title": "macOS Xcode entitlement sandbox ve signing",
+          "prerequisites": [
+            "F20_M02"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F20_M04",
+          "title": "iOS simulator cihaz provisioning ve lifecycle",
+          "prerequisites": [
+            "F20_M03"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F20_M05",
+          "title": "Platformlar arası plugin uyumluluk ve CI matrisi",
+          "prerequisites": [
+            "F20_M04"
+          ],
+          "kind": "PLATFORM"
+        },
+        {
+          "id": "F20_M06",
+          "title": "Taşınabilirlik doğrulaması ve erişim engelleri",
+          "prerequisites": [
+            "F20_M05"
+          ],
+          "kind": "PLATFORM"
+        }
+      ],
+      "coverage": "Linux GTK/native bağımlılıklar ve dağıtım; macOS sandbox entitlement notarization; iOS provisioning/signing/simulator vs device; gerçek host olmadan build iddiası yok; plugin platform desteği ve fallback."
+    },
+    {
+      "id": "F21",
+      "title": "Güvenlik ve ağ yoğunlaştırması",
+      "file": "mufredat/F21.md",
+      "gate": "Yerel kontrollü hedefte bulgu düzeltme regresyon kanıtı",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F21_M01",
+          "title": "Tehdit modeli trust boundary ve OWASP yaklaşımı",
+          "prerequisites": [
+            "F20_M06"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F21_M02",
+          "title": "Girdi path injection ve güvenli ayrıştırma",
+          "prerequisites": [
+            "F21_M01"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F21_M03",
+          "title": "TLS sertifika güveni ve pinning tradeoff",
+          "prerequisites": [
+            "F21_M02"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F21_M04",
+          "title": "Yetki kontrolü client server sınırı",
+          "prerequisites": [
+            "F21_M03"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F21_M05",
+          "title": "Bağımlılık tedarik zinciri SBOM lisans",
+          "prerequisites": [
+            "F21_M04"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F21_M06",
+          "title": "Güvenli log telemetri ve kişisel veri",
+          "prerequisites": [
+            "F21_M05"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F21_M07",
+          "title": "Savunmacı güvenlik testleri ve risk raporu",
+          "prerequisites": [
+            "F21_M06"
+          ],
+          "kind": "DOMAIN"
+        }
+      ],
+      "coverage": "Savunmacı tehdit modeli; giriş doğrulama ve authorization server tarafı; secrets/log redaction; dependency SBOM ve lisans; TLS trust/pinning rotation; insecure deserialization ve untrusted file sınırı; yerel yetkili güvenlik testleri."
+    },
+    {
+      "id": "F22",
+      "title": "AI entegrasyonu ve güvenlik",
+      "file": "mufredat/F22.md",
+      "gate": "Gerçek servis gerektirmeden tekrarlanabilir AI istemci testleri",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F22_M01",
+          "title": "LLM token context sampling kavramları",
+          "prerequisites": [
+            "F21_M07"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F22_M02",
+          "title": "Yerel fake model adapter ve sözleşme",
+          "prerequisites": [
+            "F22_M01"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F22_M03",
+          "title": "Streaming yanıt cancel timeout ve maliyet",
+          "prerequisites": [
+            "F22_M02"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F22_M04",
+          "title": "Structured output doğrulama ve güven sınırı",
+          "prerequisites": [
+            "F22_M03"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F22_M05",
+          "title": "RAG embedding retrieval değerlendirme temelleri",
+          "prerequisites": [
+            "F22_M04"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F22_M06",
+          "title": "Prompt injection araç yetkisi ve insan kontrolü",
+          "prerequisites": [
+            "F22_M05"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F22_M07",
+          "title": "Model provider backend proxy ve anahtar koruma",
+          "prerequisites": [
+            "F22_M06"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F22_M08",
+          "title": "Gizlilik veri minimizasyonu ve kalite ölçümü",
+          "prerequisites": [
+            "F22_M07"
+          ],
+          "kind": "DOMAIN"
+        }
+      ],
+      "coverage": "Model API anahtarı backend tarafında; prompt/model output güvenilmez veri; tool allowlist ve yetki; JSON validation; retrieval quality vs generation quality; hallucination değerlendirmesi; cost/cancel/rate limit; fake model zorunlu bağımsız yol."
+    },
+    {
+      "id": "F23",
+      "title": "Blockchain ve kriptografi yoğunlaştırması",
+      "file": "mufredat/F23.md",
+      "gate": "Gerçek para kullanmadan işlem ve ağ riskini açıklamak",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F23_M01",
+          "title": "Byte hash imza ve encoding farkları",
+          "prerequisites": [
+            "F22_M08"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F23_M02",
+          "title": "Wallet key custody ve test verisi",
+          "prerequisites": [
+            "F23_M01"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F23_M03",
+          "title": "JSON-RPC yerel fake node ve hata modeli",
+          "prerequisites": [
+            "F23_M02"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F23_M04",
+          "title": "Transaction fee nonce finality ve reorg",
+          "prerequisites": [
+            "F23_M03"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F23_M05",
+          "title": "Read-only explorer ve ağ doğrulama",
+          "prerequisites": [
+            "F23_M04"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F23_M06",
+          "title": "Testnet imza deneyi ve işlem önizlemesi",
+          "prerequisites": [
+            "F23_M05"
+          ],
+          "kind": "DOMAIN"
+        },
+        {
+          "id": "F23_M07",
+          "title": "Özel anahtar tohum ve işlem güvenliği",
+          "prerequisites": [
+            "F23_M06"
+          ],
+          "kind": "DOMAIN"
+        }
+      ],
+      "coverage": "Hash encoding encryption signature ayrımı; integer precision; nonce fee chainId; finality/reorg; fake JSON-RPC; key custody ve seed güvenliği; testnet isteğe bağlı ve kullanıcı yetkili; gerçek para zorunlu değil."
+    },
+    {
+      "id": "F24",
+      "title": "İleri backend ve dağıtık sistemler",
+      "file": "mufredat/F24.md",
+      "gate": "Yerel backend ve Flutter istemcisi uçtan uca testi",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F24_M01",
+          "title": "Dart server HTTP middleware ve yapılandırma",
+          "prerequisites": [
+            "F23_M07"
+          ],
+          "kind": "BACKEND"
+        },
+        {
+          "id": "F24_M02",
+          "title": "REST sözleşme OpenAPI validation",
+          "prerequisites": [
+            "F24_M01"
+          ],
+          "kind": "BACKEND"
+        },
+        {
+          "id": "F24_M03",
+          "title": "SQL PostgreSQL transaction ve migration",
+          "prerequisites": [
+            "F24_M02"
+          ],
+          "kind": "BACKEND"
+        },
+        {
+          "id": "F24_M04",
+          "title": "Authentication authorization ve session",
+          "prerequisites": [
+            "F24_M03"
+          ],
+          "kind": "BACKEND"
+        },
+        {
+          "id": "F24_M05",
+          "title": "Queue job idempotency ve retry",
+          "prerequisites": [
+            "F24_M04"
+          ],
+          "kind": "BACKEND"
+        },
+        {
+          "id": "F24_M06",
+          "title": "WebSocket backpressure ve event tasarımı",
+          "prerequisites": [
+            "F24_M05"
+          ],
+          "kind": "BACKEND"
+        },
+        {
+          "id": "F24_M07",
+          "title": "Container Linux process ağ ve secrets",
+          "prerequisites": [
+            "F24_M06"
+          ],
+          "kind": "BACKEND"
+        },
+        {
+          "id": "F24_M08",
+          "title": "Integration test observability ve API hardening",
+          "prerequisites": [
+            "F24_M07"
+          ],
+          "kind": "BACKEND"
+        }
+      ],
+      "coverage": "HTTP server routing middleware; auth/password hashing için olgun paket ve resmî güncel rehber; parameterized SQL, migration, transaction; authorization; container/process signals/shutdown; secrets; observability; local integration fixtures."
+    },
+    {
+      "id": "F25",
+      "title": "Capstone FieldLab çevrimdışı mühendislik defteri",
+      "file": "mufredat/F25.md",
+      "gate": "P2 FieldLab kullanıcısız kurulum ve veri koruma kabulü",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F25_M01",
+          "title": "Gereksinim UX veri modeli ve mimari kararlar",
+          "prerequisites": [
+            "F24_M08"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F25_M02",
+          "title": "Çevrimdışı not görev ve lab kanıtı",
+          "prerequisites": [
+            "F25_M01"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F25_M03",
+          "title": "SQLite migration arama ve export",
+          "prerequisites": [
+            "F25_M02"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F25_M04",
+          "title": "Erişilebilir responsive arayüz",
+          "prerequisites": [
+            "F25_M03"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F25_M05",
+          "title": "Sync conflict ve hata laboratuvarı",
+          "prerequisites": [
+            "F25_M04"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F25_M06",
+          "title": "Unit widget integration ve release teslimi",
+          "prerequisites": [
+            "F25_M05"
+          ],
+          "kind": "PROJECT"
+        }
+      ]
+    },
+    {
+      "id": "F26",
+      "title": "Capstone Sentinel Desk AI destekli olay inceleme",
+      "file": "mufredat/F26.md",
+      "gate": "P3 Sentinel Desk tam ürün teslimi ve güvenlik incelemesi",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F26_M01",
+          "title": "Gereksinim tehdit modeli ve servis sözleşmesi",
+          "prerequisites": [
+            "F25_M06"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F26_M02",
+          "title": "LogScope import ve backend veri hattı",
+          "prerequisites": [
+            "F26_M01"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F26_M03",
+          "title": "Filtre timeline ve olay ilişkilendirme",
+          "prerequisites": [
+            "F26_M02"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F26_M04",
+          "title": "AI açıklama adapter doğrulama ve kaynak gösterimi",
+          "prerequisites": [
+            "F26_M03"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F26_M05",
+          "title": "Rol yetki audit log ve gizlilik",
+          "prerequisites": [
+            "F26_M04"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F26_M06",
+          "title": "Offline hata latency ve performans ölçümleri",
+          "prerequisites": [
+            "F26_M05"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F26_M07",
+          "title": "Test matrisi release operasyon ve olay raporu",
+          "prerequisites": [
+            "F26_M06"
+          ],
+          "kind": "PROJECT"
+        }
+      ]
+    },
+    {
+      "id": "F27",
+      "title": "Capstone ChainLens ve mesleki kapanış",
+      "file": "mufredat/F27.md",
+      "gate": "P4 ChainLens ve dört projelik mezuniyet portföyü",
+      "yogunluk": "yonlendirme",
+      "modules": [
+        {
+          "id": "F27_M01",
+          "title": "Read-only explorer gereksinim ve veri kökeni",
+          "prerequisites": [
+            "F26_M07"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F27_M02",
+          "title": "Fake RPC ile portföy ve transaction görünümü",
+          "prerequisites": [
+            "F27_M01"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F27_M03",
+          "title": "Reorg stale data ve tutarlılık",
+          "prerequisites": [
+            "F27_M02"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F27_M04",
+          "title": "AI güvenlik ağ veritabanı ilişkili değerlendirme",
+          "prerequisites": [
+            "F27_M03"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F27_M05",
+          "title": "Paketleme CI lisans SBOM ve bakım rehberi",
+          "prerequisites": [
+            "F27_M04"
+          ],
+          "kind": "PROJECT"
+        },
+        {
+          "id": "F27_M06",
+          "title": "Bağımsız değişiklik hata ayıklama ve portföy savunması",
+          "prerequisites": [
+            "F27_M05"
+          ],
+          "kind": "PROJECT"
+        }
+      ]
+    }
+  ]
+}

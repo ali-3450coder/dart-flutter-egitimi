@@ -1,0 +1,6 @@
+List<int>? items;
+
+void main() {
+  items = [1];
+  items?..[1] = 8;
+}

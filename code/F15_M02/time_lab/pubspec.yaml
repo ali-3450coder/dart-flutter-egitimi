@@ -1,0 +1,13 @@
+name: time_lab
+description: Enjekte saat ve kontrollü Flutter async testleri.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.13.4
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  fake_async: ^1.3.3

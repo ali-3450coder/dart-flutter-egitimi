@@ -1,0 +1,8 @@
+void show() {
+  print('Dart');
+}
+
+void main() {
+  final result = show();
+  print(result);
+}

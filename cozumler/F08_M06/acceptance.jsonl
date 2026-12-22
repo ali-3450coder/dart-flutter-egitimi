@@ -1,0 +1,7 @@
+{"level":"info","message":"başladı"}
+{"level":"warning","message":"yeniden dene"}
+{}
+{"level":"error","message":"sentetik hata"}
+{"level":"info","message":"ogrenci@example.test DEMO_ONLY"}
+{"level":"debug","message":"x"}
+[]

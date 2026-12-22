@@ -1,0 +1,24 @@
+{
+  "@@locale": "tr",
+  "title": "Randevu kartı",
+  "greeting": "Hoş geldin {name}",
+  "@greeting": {
+    "description": "Kart sahibini selamlar.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "appointments": "{count, plural, =0{Randevu yok} one{1 randevu} other{{count} randevu}}",
+  "@appointments": {
+    "description": "Randevu sayısı; bu UI sıfırdan yalnız artırır.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "add": "Randevu ekle",
+  "language": "Dil"
+}

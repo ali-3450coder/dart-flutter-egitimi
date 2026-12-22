@@ -1,0 +1,138 @@
+{
+  "required": [
+    [
+      "linux",
+      "build"
+    ],
+    [
+      "linux",
+      "runtime"
+    ],
+    [
+      "web",
+      "fallback"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "successful",
+      "results": [
+        {
+          "target": "linux",
+          "kind": "build",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "linux",
+          "kind": "runtime",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "web",
+          "kind": "fallback",
+          "status": "passed",
+          "log": "fixture.log"
+        }
+      ],
+      "expected": "sentetik matris tamam"
+    },
+    {
+      "id": "missing_runtime",
+      "results": [
+        {
+          "target": "linux",
+          "kind": "build",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "web",
+          "kind": "fallback",
+          "status": "passed",
+          "log": "fixture.log"
+        }
+      ],
+      "expected": "linux/runtime: eksik"
+    },
+    {
+      "id": "blocked_fallback",
+      "results": [
+        {
+          "target": "linux",
+          "kind": "build",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "linux",
+          "kind": "runtime",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "web",
+          "kind": "fallback",
+          "status": "blocked",
+          "log": ""
+        }
+      ],
+      "expected": "web/fallback: kanıt açık"
+    },
+    {
+      "id": "duplicate_build",
+      "results": [
+        {
+          "target": "linux",
+          "kind": "build",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "linux",
+          "kind": "build",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "linux",
+          "kind": "runtime",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "web",
+          "kind": "fallback",
+          "status": "passed",
+          "log": "fixture.log"
+        }
+      ],
+      "expected": "linux/build: yinelenmiş"
+    },
+    {
+      "id": "passed_without_log",
+      "results": [
+        {
+          "target": "linux",
+          "kind": "build",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "linux",
+          "kind": "runtime",
+          "status": "passed",
+          "log": "fixture.log"
+        },
+        {
+          "target": "web",
+          "kind": "fallback",
+          "status": "passed",
+          "log": ""
+        }
+      ],
+      "expected": "web/fallback: kanıt açık"
+    }
+  ]
+}

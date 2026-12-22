@@ -1,0 +1,5 @@
+.local/
+*.sqlite
+*.sqlite-*
+__pycache__/
+.dart_tool/

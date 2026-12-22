@@ -1,0 +1,91 @@
+[
+  {
+    "id": "device_missing",
+    "kind": "provisioning",
+    "app_id": true,
+    "signer": true,
+    "device": false,
+    "expiry": true,
+    "entitlements": true,
+    "expected": [
+      "device"
+    ]
+  },
+  {
+    "id": "entitlement_missing",
+    "kind": "provisioning",
+    "app_id": true,
+    "signer": true,
+    "device": true,
+    "expiry": true,
+    "entitlements": false,
+    "expected": [
+      "entitlements"
+    ]
+  },
+  {
+    "id": "profile_matches",
+    "kind": "provisioning",
+    "app_id": true,
+    "signer": true,
+    "device": true,
+    "expiry": true,
+    "entitlements": true,
+    "expected": []
+  },
+  {
+    "id": "resume_after_background",
+    "kind": "lifecycle",
+    "events": [
+      {
+        "type": "save_confirmed",
+        "value": "ilk taslak"
+      },
+      {
+        "type": "background"
+      },
+      {
+        "type": "relaunch"
+      }
+    ],
+    "expected": "ilk taslak"
+  },
+  {
+    "id": "termination_without_notice",
+    "kind": "lifecycle",
+    "events": [
+      {
+        "type": "save_confirmed",
+        "value": "ilk taslak"
+      },
+      {
+        "type": "edit",
+        "value": "ikinci taslak"
+      },
+      {
+        "type": "killed"
+      },
+      {
+        "type": "relaunch"
+      }
+    ],
+    "expected": "ilk taslak"
+  },
+  {
+    "id": "termination_before_any_save",
+    "kind": "lifecycle",
+    "events": [
+      {
+        "type": "edit",
+        "value": "ilk taslak"
+      },
+      {
+        "type": "killed"
+      },
+      {
+        "type": "relaunch"
+      }
+    ],
+    "expected": null
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "@@locale": "en",
+  "title": "Appointment card",
+  "greeting": "Hello {name}",
+  "@greeting": {
+    "description": "Kart sahibini selamlar.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "appointments": "{count, plural, =0{No appointments} one{1 appointment} other{{count} appointments}}",
+  "@appointments": {
+    "description": "Randevu sayısı; bu UI sıfırdan yalnız artırır.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "add": "Add appointment",
+  "language": "Language"
+}

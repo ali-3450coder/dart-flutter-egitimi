@@ -1,0 +1,7 @@
+name: f13_m05_cache
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  sqlite3: 3.8.0
+
+

@@ -1,0 +1,7 @@
+void main() {
+  if (true) {
+    final detail = 'İçeride';
+    print(detail);
+  }
+  print(detail);
+}

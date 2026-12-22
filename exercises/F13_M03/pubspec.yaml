@@ -1,0 +1,5 @@
+name: f13_m03_repository
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  sqlite3: 3.8.0

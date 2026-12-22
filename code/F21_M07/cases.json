@@ -1,0 +1,37 @@
+[
+  {
+    "id": "read_owner",
+    "actor": "ada",
+    "owner": "ada",
+    "action": "read",
+    "expected": "allowed"
+  },
+  {
+    "id": "read_other",
+    "actor": "deniz",
+    "owner": "ada",
+    "action": "read",
+    "expected": "denied"
+  },
+  {
+    "id": "read_no_identity",
+    "actor": null,
+    "owner": "ada",
+    "action": "read",
+    "expected": "denied"
+  },
+  {
+    "id": "read_no_record",
+    "actor": "ada",
+    "owner": null,
+    "action": "read",
+    "expected": "denied"
+  },
+  {
+    "id": "publish_closed",
+    "actor": "ada",
+    "owner": "ada",
+    "action": "publish",
+    "expected": "denied"
+  }
+]

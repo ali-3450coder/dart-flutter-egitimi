@@ -1,0 +1,10 @@
+{
+  "name": "InheritedWidget laboratuvarı",
+  "short_name": "InheritedWidget",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6750a4",
+  "description": "Ağaç üzerinden bağımlılık aktarımı.",
+  "prefer_related_applications": false
+}

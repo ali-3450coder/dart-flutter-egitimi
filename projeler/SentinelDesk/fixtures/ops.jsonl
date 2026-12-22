@@ -1,0 +1,3 @@
+{"level":"info","message":"service=api deploy started email=ogrenci@example.test token=DEMO_ONLY"}
+{"level":"error","message":"service=api deploy failed password=SYNTHETIC_ONLY"}
+{"level":"warning","message":"service=worker queue delayed secret=LOCAL_FIXTURE"}

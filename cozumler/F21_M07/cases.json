@@ -1,0 +1,72 @@
+[
+  {
+    "id": "read_owner",
+    "actor": "ada",
+    "owner": "ada",
+    "action": "read",
+    "expected": "allowed"
+  },
+  {
+    "id": "read_other",
+    "actor": "deniz",
+    "owner": "ada",
+    "action": "read",
+    "expected": "denied"
+  },
+  {
+    "id": "read_no_identity",
+    "actor": null,
+    "owner": "ada",
+    "action": "read",
+    "expected": "denied"
+  },
+  {
+    "id": "read_no_record",
+    "actor": "ada",
+    "owner": null,
+    "action": "read",
+    "expected": "denied"
+  },
+  {
+    "id": "edit_permitted_owner",
+    "actor": "ada",
+    "owner": "ada",
+    "action": "edit",
+    "expected": "allowed"
+  },
+  {
+    "id": "edit_nonmember_owner",
+    "actor": "deniz",
+    "owner": "deniz",
+    "action": "edit",
+    "expected": "denied"
+  },
+  {
+    "id": "edit_other_owner",
+    "actor": "ada",
+    "owner": "deniz",
+    "action": "edit",
+    "expected": "denied"
+  },
+  {
+    "id": "edit_no_identity",
+    "actor": null,
+    "owner": "ada",
+    "action": "edit",
+    "expected": "denied"
+  },
+  {
+    "id": "edit_no_record",
+    "actor": "ada",
+    "owner": null,
+    "action": "edit",
+    "expected": "denied"
+  },
+  {
+    "id": "publish_closed",
+    "actor": "ada",
+    "owner": "ada",
+    "action": "publish",
+    "expected": "denied"
+  }
+]

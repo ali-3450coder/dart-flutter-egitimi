@@ -1,0 +1,8 @@
+name: f24_m03_demo
+description: SQLite üzerinde transactional-rollback ilkesinin Dart karşılığı.
+publish_to: none
+version: 0.1.0
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  sqlite3: 3.8.0

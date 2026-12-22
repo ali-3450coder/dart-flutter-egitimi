@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Dart ve Flutter Eğitimi">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061325"/>
+      <stop offset="52%" stop-color="#09213A"/>
+      <stop offset="100%" stop-color="#0B2942"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="80%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="12%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#0284C7"/>
+      <stop offset="70%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect width="1200" height="340" rx="22"/>
+    </clipPath>
+    <clipPath id="gridClip">
+      <rect x="520" y="178" width="680" height="162"/>
+    </clipPath>
+    
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#glowA)"/>
+    <rect width="1200" height="340" fill="url(#glowB)"/>
+
+    <!-- Perspective 3D floor grid -->
+    <g clip-path="url(#gridClip)">
+      <line x1="520" y1="178" x2="1240" y2="178" stroke="#38BDF8" stroke-opacity="0.04" stroke-width="1"/>
+    <line x1="520" y1="190" x2="1240" y2="190" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/>
+    <line x1="520" y1="210" x2="1240" y2="210" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="520" y1="237" x2="1240" y2="237" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="520" y1="267" x2="1240" y2="267" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="520" y1="302" x2="1240" y2="302" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="520" y1="340" x2="1240" y2="340" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="520.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="580.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="640.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="700.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="760.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="820.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="880.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="940.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1000.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1060.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1120.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1180.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1240.0" y2="340" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    </g>
+
+    <!-- Subtle top shimmer line -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accentLine)"/>
+    <rect x="-260" y="0" width="260" height="3" fill="url(#accentLine)">
+      <animate attributeName="x" values="-260;1200" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Left subtle corner nodes -->
+    <circle cx="34" cy="34" r="2.2" fill="#38BDF8" opacity="0.55"/>
+    <circle cx="48" cy="34" r="2.2" fill="#0284C7" opacity="0.45"/>
+    <circle cx="62" cy="34" r="2.2" fill="#2DD4BF" opacity="0.35"/>
+
+    <!-- Bespoke 3D Isometric Artwork -->
+    <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-6;0,0" dur="5.8s" repeatCount="indefinite"/>
+      <polygon points="777.0,224.0 895.0,272.0 895.0,284.0 777.0,236.0" fill="#082F49" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <polygon points="895.0,272.0 1013.0,224.0 1013.0,236.0 895.0,284.0" fill="#041C2C" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <polygon points="895.0,176.0 1013.0,224.0 895.0,272.0 777.0,224.0" fill="#0C4A6E" stroke="#38BDF8" stroke-opacity="0.58" stroke-width="1.1"/>
+    <text x="862" y="228" fill="#7DD3FC" font-size="10.5" font-weight="700" font-family="ui-monospace,Consolas,monospace">MULTI-PLATFORM</text></g><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-10;0,0" dur="4.9s" repeatCount="indefinite"/>
+      <polygon points="834.0,174.0 942.0,218.0 942.0,230.0 834.0,186.0" fill="#075985" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="1"/>
+      <polygon points="942.0,218.0 1050.0,174.0 1050.0,186.0 942.0,230.0" fill="#0C4A6E" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="1"/>
+      <polygon points="942.0,130.0 1050.0,174.0 942.0,218.0 834.0,174.0" fill="#0369A1" stroke="#2DD4BF" stroke-opacity="0.66" stroke-width="1.1"/>
+    <text x="908" y="178" fill="#99F6E4" font-size="10.5" font-weight="700" font-family="ui-monospace,Consolas,monospace">RENDER ENGINE</text></g><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-14;0,0" dur="4.2s" repeatCount="indefinite"/>
+      <polygon points="816.0,122.0 908.0,160.0 908.0,172.0 816.0,134.0" fill="#0369A1" stroke="#BAE6FD" stroke-opacity="0.68" stroke-width="1"/>
+      <polygon points="908.0,160.0 1000.0,122.0 1000.0,134.0 908.0,172.0" fill="#075985" stroke="#BAE6FD" stroke-opacity="0.68" stroke-width="1"/>
+      <polygon points="908.0,84.0 1000.0,122.0 908.0,160.0 816.0,122.0" fill="#0284C7" stroke="#BAE6FD" stroke-opacity="0.84" stroke-width="1.1"/>
+    <text x="875" y="126" fill="#E0F2FE" font-size="10.5" font-weight="700" font-family="ui-monospace,Consolas,monospace">WIDGET TREE</text></g><g filter="url(#softGlow)"><animateTransform attributeName="transform" type="translate" values="0,0;0,-18;0,0" dur="3.6s" repeatCount="indefinite"/><polygon points="1038,68 1072,102 1038,136 1004,102" fill="#38BDF8" fill-opacity="0.88" stroke="#E0F2FE" stroke-width="1.2"/><polygon points="1038,102 1072,102 1038,136" fill="#0284C7" fill-opacity="0.95"/><polygon points="1038,68 1072,102 1038,102" fill="#2DD4BF" fill-opacity="0.72"/></g>
+    <g filter="url(#softGlow)">
+      <ellipse cx="930" cy="176" rx="160" ry="48" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2" transform="rotate(-10 930 176)"/>
+      <circle cx="0" cy="0" r="4.2" fill="#2DD4BF">
+        <animateMotion dur="5.2s" repeatCount="indefinite" path="M770,176 A160,48 -10 1,1 1090,176 A160,48 -10 1,1 770,176"/>
+      </circle>
+    </g>
+    <g font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#7DD3FC" opacity="0.58">
+      <text x="744" y="88">LogScope</text>
+      <text x="742" y="276">FieldLab • SentinelDesk</text>
+      <text x="1028" y="276">ChainLens</text>
+    </g>
+    
+
+    <!-- Left Typography Block -->
+    <g transform="translate(58, 62)">
+      <rect width="412.4" height="28" rx="14" fill="#0284C7" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="16" y="18.5" fill="#38BDF8" font-size="11.5" font-weight="700" letter-spacing="1.2" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">UYGULAMALI ÇOKLU PLATFORM  •  DART &amp; FLUTTER</text>
+    </g>
+
+    <text x="58" y="148" fill="url(#titleGrad)" font-size="46" font-weight="800" letter-spacing="-0.8" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Dart ve Flutter Eğitimi</text>
+    <text x="58" y="190" fill="#CBD5E1" font-size="18.5" font-weight="500" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Sıfırdan Üretim Seviyesine 28 Faz ve 4 Gerçek Proje</text>
+    <text x="58" y="218" fill="#94A3B8" font-size="14.5" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Widget Ağacı · State · Ağ/Auth · Test · Android/Web/Masaüstü · Güvenlik</text>
+
+    <g transform="translate(58.0, 256)"><rect width="163.2" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">28 Faz / 220 Ders</text></g>
+  <g transform="translate(233.2, 256)"><rect width="140.4" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">4 Gerçek Proje</text></g>
+  <g transform="translate(385.6, 256)"><rect width="148.0" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Obsidian Uyumlu</text></g>
+  <g transform="translate(545.6, 256)"><rect width="170.8" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">MIT + CC BY-SA 4.0</text></g>
+
+    <!-- Inner glass border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="21.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+</svg>

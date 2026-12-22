@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+# LocalFileComparator yeniden ürettiğinde test/failures altına PNG düşer; yeni üretim
+# yoksayılır, ama dersin kasıtlı başlangıç-mismatch örneği (bu 4 dosya) beyaz listededir.
+test/failures/*
+!test/failures/status_masterImage.png
+!test/failures/status_testImage.png
+!test/failures/status_isolatedDiff.png
+!test/failures/status_maskedDiff.png

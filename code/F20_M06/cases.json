@@ -1,0 +1,101 @@
+[
+  {
+    "id": "linux_no_toolchain",
+    "target": "linux",
+    "kind": "build",
+    "revision": "h2",
+    "access_gap": true,
+    "evidence": null,
+    "expected": "blocked"
+  },
+  {
+    "id": "macos_build_only",
+    "target": "macos",
+    "kind": "window",
+    "revision": "h2",
+    "access_gap": false,
+    "evidence": {
+      "target": "macos",
+      "kind": "build",
+      "source": "real",
+      "revision": "h2",
+      "exit": 0
+    },
+    "expected": "pending"
+  },
+  {
+    "id": "ios_wrong_target",
+    "target": "iphone",
+    "kind": "runtime",
+    "revision": "h2",
+    "access_gap": false,
+    "evidence": {
+      "target": "ios-simulator",
+      "kind": "runtime",
+      "source": "real",
+      "revision": "h2",
+      "exit": 0
+    },
+    "expected": "pending"
+  },
+  {
+    "id": "synthetic_window",
+    "target": "linux",
+    "kind": "window",
+    "revision": "h2",
+    "access_gap": false,
+    "evidence": {
+      "target": "linux",
+      "kind": "window",
+      "source": "synthetic",
+      "revision": "h2",
+      "exit": 0
+    },
+    "expected": "pending"
+  },
+  {
+    "id": "old_revision",
+    "target": "linux",
+    "kind": "build",
+    "revision": "h2",
+    "access_gap": false,
+    "evidence": {
+      "target": "linux",
+      "kind": "build",
+      "source": "real",
+      "revision": "h1",
+      "exit": 0
+    },
+    "expected": "pending"
+  },
+  {
+    "id": "failed_check",
+    "target": "linux",
+    "kind": "build",
+    "revision": "h2",
+    "access_gap": false,
+    "evidence": {
+      "target": "linux",
+      "kind": "build",
+      "source": "real",
+      "revision": "h2",
+      "exit": 1
+    },
+    "expected": "failed"
+  },
+  {
+    "id": "matching_sample",
+    "target": "linux",
+    "kind": "build",
+    "revision": "h2",
+    "access_gap": false,
+    "evidence": {
+      "target": "linux",
+      "kind": "build",
+      "source": "real",
+      "revision": "h2",
+      "exit": 0
+    },
+    "expected": "verified"
+  }
+]

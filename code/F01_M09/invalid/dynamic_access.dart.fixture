@@ -1,0 +1,7 @@
+void readLength(dynamic value) {
+  print(value.length);
+}
+
+void main() {
+  readLength(7);
+}

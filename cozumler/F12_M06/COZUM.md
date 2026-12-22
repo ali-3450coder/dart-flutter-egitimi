@@ -1,0 +1,3 @@
+# F12_M06 çözüm gerekçesi
+Çizilen sayı değişimlerine read abone olmaz. Çözüm Consumer ile dinler; öğrenci kopyasında Builder içindeki read yerine watch seçmek de geçerlidir. Callback içindeki read komut içindir ve doğru kalır. ChangeNotifierProvider ayrıca ChangeNotifier bildirimine abone olur ve create ile ürettiğini dispose eder. Rastgele setState eklemek sorumluluğu dağıtır.
+Bağımsız ödev remove, sıfırda erken döner; kalan durumda bir azaltıp bildirir. Getter'da eksi değeri gizlemek yerine model invariant'ı korunur. Alternatif: if (_count > 0) gövdesi. Yeni bağımlılık veya ayrı sayaç gerekmez. Çözümün ek metodu tester ile doğrulanır; yeni UI kontrolü eklenmez.

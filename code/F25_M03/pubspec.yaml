@@ -1,0 +1,17 @@
+name: fieldlab_m03_dart
+description: F25_M03 Python->Dart karşılaştırması için SQLite migration/arama/export.
+publish_to: none
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  sqlite3: ^3.8.0
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: system
+      name:
+        windows: winsqlite3
+        default: sqlite3

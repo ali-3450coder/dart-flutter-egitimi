@@ -1,0 +1,7 @@
+String label(String command) {
+  return switch (command) {
+    'start' => 'Başlat',
+    'stop' => 'Durdur',
+  };
+}
+void main() { print(label('other')); }
