@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="100%" role="img" aria-label="4 Gerçek Dart ve Flutter Projesi">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051120"/>
+      <stop offset="100%" stop-color="#08243B"/>
+    </linearGradient>
+    <clipPath id="pc"><rect width="1200" height="226" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#pc)">
+    <rect width="1200" height="226" fill="url(#pbg)"/>
+    <text x="38" y="31" fill="#7DD3FC" font-size="11.5" font-weight="700" letter-spacing="1.4" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">PORTFÖY VİTRİNİ  •  4 GERÇEK UYGULAMA PROJESİ</text>
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="4.6s" begin="0s" repeatCount="indefinite"/>
+      <rect x="36" y="52" width="264" height="148" rx="16" fill="#0B2239" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="36" y="52" width="264" height="5" rx="2.5" fill="#0284C7"/>
+      <text x="56" y="82" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1.1" font-family="ui-monospace,Consolas,monospace">01 • CLI ARACI</text>
+      <text x="56" y="118" fill="#F8FAFC" font-size="24" font-weight="800" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">LogScope</text>
+      <text x="56" y="146" fill="#CBD5E1" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Dosya, streaming, JSONL</text>
+      <rect x="56" y="162" width="184" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="68" y="178" fill="#38BDF8" font-size="11" font-weight="600" font-family="ui-monospace,Consolas,monospace">code/F08_M06/</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="4.6s" begin="0.7s" repeatCount="indefinite"/>
+      <rect x="324" y="52" width="264" height="148" rx="16" fill="#0B2239" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="324" y="52" width="264" height="5" rx="2.5" fill="#0D9488"/>
+      <text x="344" y="82" fill="#2DD4BF" font-size="11" font-weight="700" letter-spacing="1.1" font-family="ui-monospace,Consolas,monospace">02 • SAHA UYG.</text>
+      <text x="344" y="118" fill="#F8FAFC" font-size="24" font-weight="800" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">FieldLab</text>
+      <text x="344" y="146" fill="#CBD5E1" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Offline-first, kalıcı veri</text>
+      <rect x="344" y="162" width="184" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="356" y="178" fill="#2DD4BF" font-size="11" font-weight="600" font-family="ui-monospace,Consolas,monospace">projeler/FieldLab/</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="4.6s" begin="1.4s" repeatCount="indefinite"/>
+      <rect x="612" y="52" width="264" height="148" rx="16" fill="#0B2239" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="612" y="52" width="264" height="5" rx="2.5" fill="#2563EB"/>
+      <text x="632" y="82" fill="#60A5FA" font-size="11" font-weight="700" letter-spacing="1.1" font-family="ui-monospace,Consolas,monospace">03 • ÜRÜN &amp; API</text>
+      <text x="632" y="118" fill="#F8FAFC" font-size="24" font-weight="800" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">SentinelDesk</text>
+      <text x="632" y="146" fill="#CBD5E1" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Auth, ağ, test &amp; güvenlik</text>
+      <rect x="632" y="162" width="184" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="644" y="178" fill="#60A5FA" font-size="11" font-weight="600" font-family="ui-monospace,Consolas,monospace">projeler/SentinelDesk/</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="4.6s" begin="2.1s" repeatCount="indefinite"/>
+      <rect x="900" y="52" width="264" height="148" rx="16" fill="#0B2239" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="900" y="52" width="264" height="5" rx="2.5" fill="#0EA5E9"/>
+      <text x="920" y="82" fill="#7DD3FC" font-size="11" font-weight="700" letter-spacing="1.1" font-family="ui-monospace,Consolas,monospace">04 • İLERİ MİMARİ</text>
+      <text x="920" y="118" fill="#F8FAFC" font-size="24" font-weight="800" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">ChainLens</text>
+      <text x="920" y="146" fill="#CBD5E1" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Gözlemlenebilirlik &amp; perf</text>
+      <rect x="920" y="162" width="184" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#7DD3FC" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="932" y="178" fill="#7DD3FC" font-size="11" font-weight="600" font-family="ui-monospace,Consolas,monospace">projeler/ChainLens/</text>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="224.5" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  </g>
+</svg>
